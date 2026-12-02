@@ -7,7 +7,7 @@
 Summary:	An XHTML content negotiation module for Apache
 Name:		apache-%{mod_name}
 Version:	1.0a
-Release:	10
+Release:	11
 Group:		System/Servers
 License:	Apache License
 URL:		https://mod-xhtml-neg.sourceforge.net/
